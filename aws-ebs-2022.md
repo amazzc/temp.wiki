@@ -32,6 +32,9 @@
 # 洞察
 ![image](https://user-images.githubusercontent.com/6874015/164886926-6c30a466-78b3-46a9-841b-411eb27bece0.png)
 ![image](https://user-images.githubusercontent.com/6874015/164886952-db4187ca-9905-428b-871f-8fee4ce12e45.png)
+![image](https://user-images.githubusercontent.com/6874015/164887090-c8b11150-73cd-4676-a41c-af8946c45a50.png)
+![image](https://user-images.githubusercontent.com/6874015/164887092-b5aa21bd-ae7e-4e1b-b7f6-4bf43bd521bc.png)
+![image](https://user-images.githubusercontent.com/6874015/164887099-703a4ed1-057e-4548-995b-752c213948f6.png)
 
 
 
